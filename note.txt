@@ -1,0 +1,47 @@
+Prompts for MamaPutOnline
+
+Prompt 1: Overall Project Prompt
+Kindly Build for me a complete,porfessional, single file, fully responsive landing page for MamaPutOnline, a Nigerian restaurant using only HTML and Vanilla CSS. Make it warm, attractive, welcoming, and culturally appropriate with Nigerian food vibes: warm colors, earthy tones, green, yellow, red accents. Include sticky header & footer, split hero section, left sidebar navigation, and right-side dish cards grid.
+Insert comments in your codes
+
+Prompt  2: Header Section
+Make a sticky top header with an attractive logo MamaPutOnline, navigation links: Home, About, Menu, Services, Remarks and contact , and a prominent cart button.
+Add a mobile hamburger menu that toggles the nav on mobile screens.
+Use semi-transparent backdrop blur for modern feel, with Nigerian flag-inspired red and orange accents.
+
+Prompt 3: Hero Section
+Create a two column hero (on desktop) that splits vertically.
+Left side: Strong tagline Welcome to MamaPutOnline, welcoming subtitle about authentic Nigerian home cooked meals, CTA buttons: Browse Menu and Order Now, and trust signals - delivery time, number of dishes, rating.
+Right side: Large attractive image of steaming Nigerian food with overlay badge Freshly Cooked with the right aspect ratio and with the right pixelization
+Make the image container have nice shadow and hover zoom effect.
+
+Prompt 4: Main section (Sidebar + Content)
+Use CSS Grid for the main container: fixed-width left sidebar (280px) and flexible right content area."
+Make the sidebar sticky on scroll.
+Sidebar should have clear category links: Soups, Swallows, Local Delicacies, Proteins with hover and active states.
+Let it have at least three rows on the landing page, on the right side of the side panel, with each row having 6 product cards
+
+Prompt 5: Dish Cards
+Build me an attractive food cards in a responsive CSS Grid.
+Each card needs: high-quality food image, dish name, price in Naira (₦), short mouth-watering description, and a bold Add to Cart and Order Now buttons.
+Add hover lift effect and smooth transitions.
+Group cards under proper section headings Soups, Swallows, local delicacies and protien with anchor IDs for navigation.
+
+Prompt 6:Services Section
+Build me the services with a full width and showing the services we render ranging from Home Delivery,Corporate Orders, Event Catering, Family Packs, Express Delivery.
+Add mouth wtering decription and heading for each Services
+Add prices and order now CTA
+
+Prompt 7: Remark Section
+Buid me a Testimonial section where satisfied customers gave their remark with star rating
+Add pictures and names of the testionial
+Add 'Happy With Us' simple form that will collect customer's information(name, email, picture and star rating) for the Remark
+
+
+Prompt 8 Contact Section
+Design for me a simple contact us page with a heading Get Intouch with links to Phone number, linkedin, twitter, email and facebook
+
+Prompt 9: Footer
+Create a dark, rich footer with multiple columns."
+Include logo/name, quick links, contact info, and social links."
+Add copyright at the bottom.
