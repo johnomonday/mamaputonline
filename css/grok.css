@@ -722,10 +722,27 @@ ul { list-style: none; }
     .contact-card { display: none; }
 }
 
+@media (max-width: 900px) {
+    #hero { grid-template-columns: 1fr; }
+    .hero-right { display: none; }   /* hide image on very small screens */
+    #main-section { grid-template-columns: 1fr; }
+    .sidebar {
+    position: static;
+    margin-right: 0; margin-bottom: var(--sp-xl);
+    }
+    .sidebar-menu { flex-direction: row; flex-wrap: wrap; }
+}
+
 @media (max-width: 768px) {
     .main-nav { display: none; }
     .hamburger { display: flex; }
     .form-row { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr; }
     .services-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+    .cards-grid { grid-template-columns: 1fr; }
+    .hero-ctas { flex-direction: column; }
+    .trust-row { gap: var(--sp-lg); }
+    .services-grid { grid-template-columns: 1fr; }
 }
